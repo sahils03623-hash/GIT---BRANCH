@@ -4,4 +4,17 @@ This repository demonstrates a collaborative Git branching workflow, including u
 
 ## Workflow
 
-The feature branch will document the steps and conflict-resolution notes for this exercise.
+1. Clone the repository.
+2. Create and switch to a feature branch.
+3. Update project documentation or code.
+4. Commit and push the feature branch.
+5. Update `main`, then merge `main` into the feature branch.
+6. Resolve any conflicts, mark them resolved, and commit the merge.
+7. Push the feature branch and open a pull request.
+
+## Exercise Summary
+
+- Repository: `sahils03623-hash/GIT---BRANCH`
+- Feature branch: `feature/git-collaboration-demo`
+- Base branch: `main`
+- Conflict resolution: Documentation changes will be combined rather than overwritten.
